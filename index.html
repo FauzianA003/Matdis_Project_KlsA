@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kriptografi - Caesar Cipher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Kriptografi - Caesar Cipher</h1>
+
+    <!-- PENJELASAN -->
+    <section class="card">
+        <h2>Pengertian Kriptografi</h2>
+        <p>
+            Kriptografi adalah ilmu dan seni untuk menjaga keamanan informasi dengan
+            cara mengubah pesan asli (plaintext) menjadi pesan tersandi (ciphertext)
+            sehingga tidak dapat dipahami oleh pihak yang tidak berwenang.
+        </p>
+
+        <h2>Pengertian Caesar Cipher</h2>
+        <p>
+            Caesar Cipher adalah salah satu metode kriptografi klasik yang menggunakan
+            teknik substitusi. Setiap huruf pada plaintext digeser beberapa posisi
+            dalam alfabet berdasarkan nilai pergeseran tertentu (shift).
+        </p>
+
+        <h2>Karakteristik Caesar Cipher</h2>
+        <ul>
+            <li>Menggunakan pergeseran alfabet</li>
+            <li>Termasuk kriptografi klasik</li>
+            <li>Mudah dipahami dan diimplementasikan</li>
+            <li>Kurang aman untuk sistem modern</li>
+        </ul>
+
+        <h2>Contoh</h2>
+        <p>
+            Jika shift = 3, maka:<br>
+            A → D, B → E, C → F<br>
+            Kata <b>DATA</b> akan menjadi <b>GDWD</b>
+        </p>
+    </section>
+
+    <!-- APLIKASI -->
+    <section class="card">
+        <h2>Enkripsi & Dekripsi Caesar Cipher</h2>
+
+        <label for="text">Teks:</label>
+        <textarea id="text" rows="6" placeholder="Masukkan teks panjang di sini..."></textarea>
+
+        <label for="shift">Shift:</label>
+        <input type="number" id="shift" value="3">
+
+        <div class="buttons">
+            <button onclick="encrypt()">Enkripsi</button>
+            <button onclick="decrypt()">Dekripsi</button>
+        </div>
+
+        <label for="result">Hasil:</label>
+        <textarea id="result" rows="6" readonly placeholder="Hasil akan muncul di sini..."></textarea>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

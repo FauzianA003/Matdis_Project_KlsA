@@ -1,0 +1,158 @@
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    padding: 40px 15px;
+    color: #333;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+
+/* JUDUL */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 35px;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* CARD */
+.card {
+    background: #ffffff;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    animation: fadeUp 0.6s ease;
+}
+
+/* ANIMASI */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SUB JUDUL */
+.card h2 {
+    margin-bottom: 15px;
+    color: #4b3f72;
+    border-left: 5px solid #667eea;
+    padding-left: 10px;
+}
+
+/* TEKS */
+.card p,
+.card li {
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* LIST */
+ul, ol {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+/* LABEL */
+label {
+    font-weight: bold;
+    margin-top: 15px;
+    display: block;
+    color: #4b3f72;
+}
+
+/* INPUT & TEXTAREA */
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* FOCUS */
+input:focus,
+textarea:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 8px rgba(102,126,234,0.4);
+}
+
+/* TEXTAREA */
+textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+/* BUTTON AREA */
+.buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* BUTTON */
+button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 12px 25px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* HOVER BUTTON */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #e0e0e0;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    button {
+        margin: 8px 0;
+        width: 100%;
+    }
+}
